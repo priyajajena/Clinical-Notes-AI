@@ -1,0 +1,6 @@
+{
+  "name": "ClinicalNotes AI",
+  "description": "An AI-powered clinical transcript summarizer, SOAP note generator, and ICD-10 coding suggestion demo.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
